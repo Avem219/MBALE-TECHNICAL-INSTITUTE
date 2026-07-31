@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Mbale Technical Institute</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root { --primary: #0f2c59; --secondary: #d97706; --dark: #1f2937; --light: #f8fafc; --gray: #6b7280; --white: #ffffff; }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Inter', sans-serif; }
+        body { background-color: var(--light); color: var(--dark); line-height: 1.6; }
+        .top-bar { background: var(--primary); color: var(--white); padding: 8px 5%; display: flex; justify-content: space-between; font-size: 0.85rem; }
+        .top-bar div span { margin-right: 15px; }
+        header { background: var(--white); box-shadow: 0 2px 10px rgba(0,0,0,0.08); position: sticky; top: 0; z-index: 1000; }
+        nav { display: flex; justify-content: space-between; align-items: center; padding: 12px 5%; }
+        .logo { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--primary); font-weight: 700; font-size: 1.25rem; }
+        .logo img { height: 48px; width: auto; object-fit: contain; }
+        .nav-links { display: flex; list-style: none; gap: 25px; align-items: center; }
+        .nav-links a { text-decoration: none; color: var(--dark); font-weight: 600; transition: color 0.3s; }
+        .nav-links a:hover, .nav-links a.active { color: var(--secondary); }
+        .btn-apply { background: var(--secondary); color: var(--white) !important; padding: 8px 20px; border-radius: 5px; }
+        .hero { background: linear-gradient(rgba(15, 44, 89, 0.88), rgba(15, 44, 89, 0.88)), url('images/building.jpg') center/cover no-repeat; color: var(--white); padding: 110px 5% 100px; text-align: center; }
+        .hero h1 { font-size: 2.8rem; margin-bottom: 15px; font-weight: 700; }
+        .hero p { font-size: 1.15rem; max-width: 700px; margin: 0 auto 30px; color: #e2e8f0; }
+        .btn { padding: 12px 28px; border-radius: 5px; text-decoration: none; font-weight: 600; display: inline-block; }
+        .btn-primary { background: var(--secondary); color: var(--white); }
+        .btn-outline { border: 2px solid var(--white); color: var(--white); margin-left: 10px; }
+        .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; padding: 0 5%; margin-top: -40px; position: relative; z-index: 10; }
+        .feature-card { background: var(--white); padding: 25px; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.08); text-align: center; }
+        .feature-card i { font-size: 2rem; color: var(--primary); margin-bottom: 12px; }
+        section { padding: 70px 5%; }
+        .section-title { text-align: center; margin-bottom: 45px; }
+        .section-title h2 { font-size: 2rem; color: var(--primary); }
+        .section-title div { width: 60px; height: 4px; background: var(--secondary); margin: 8px auto 0; }
+        footer { background: var(--dark); color: var(--white); padding: 50px 5% 20px; }
+        .footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 30px; margin-bottom: 40px; }
+        .footer-col h4 { margin-bottom: 15px; color: var(--secondary); }
+        .footer-col ul { list-style: none; }
+        .footer-col ul li { margin-bottom: 8px; }
+        .footer-col ul li a { color: #d1d5db; text-decoration: none; }
+        .copyright { text-align: center; border-top: 1px solid #374151; padding-top: 20px; font-size: 0.9rem; color: var(--gray); }
+    </style>
+</head>
+<body>
+
+    <div class="top-bar">
+        <div>
+            <span><i class="fa-solid fa-envelope"></i> info@mbaletech.ac.ug</span>
+            <span><i class="fa-solid fa-phone"></i> +256 (0) 454 123 456</span>
+        </div>
+        <div><span><i class="fa-solid fa-location-dot"></i> Mbale, Uganda</span></div>
+    </div>
+
+    <header>
+        <nav>
+            <a href="index.html" class="logo">
+                <img src="images/logo2.jpg" alt="Mbale Technical Institute Logo">
+                <span>Mbale Technical Institute</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="admissions.html">Admissions</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="admissions.html" class="btn-apply">Apply Online</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Empowering Hands, Building Futures</h1>
+        <p>Acquire industry-ready technical skills and practical expertise at Mbale's premier vocational institute.</p>
+        <div>
+            <a href="courses.html" class="btn btn-primary">Explore Programs</a>
+            <a href="admissions.html" class="btn btn-outline">Apply Online</a>
+        </div>
+    </section>
+
+    <div class="features">
+        <div class="feature-card">
+            <i class="fa-solid fa-screwdriver-wrench"></i>
+            <h3>Practical Focus</h3>
+            <p>Hands-on vocational instruction preparing learners directly for trade and self-employment[cite: 1].</p>
+        </div>
+        <div class="feature-card">
+            <i class="fa-solid fa-certificate"></i>
+            <h3>Recognized Certificates</h3>
+            <p>Nationally recognized technical certifications across vital trade industries[cite: 1].</p>
+        </div>
+        <div class="feature-card">
+            <i class="fa-solid fa-laptop-code"></i>
+            <h3>Modern Laboratories</h3>
+            <p>Fully equipped computer labs and hands-on mechanical workshops.</p>
+        </div>
+    </div>
+
+    <section>
+        <div class="section-title">
+            <h2>Welcome to Mbale Technical Institute</h2>
+            <div></div>
+        </div>
+        <p style="text-align: center; max-width: 800px; margin: 0 auto; color: var(--gray);">
+            We offer accredited vocational programs designed to provide practical skills for direct employment or self-employment[cite: 1]. Applications are now open for upcoming intakes!
+        </p>
+    </section>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>Mbale Technical Institute</h4>
+                <p>Developing practical specialists and technical innovators in Eastern Uganda.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="courses.html">Academic Courses</a></li>
+                    <li><a href="admissions.html">Online Admissions</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Info</h4>
+                <p><i class="fa-solid fa-location-dot"></i> Mbale, Uganda</p>
+                <p><i class="fa-solid fa-phone"></i> +256 (0) 454 123 456</p>
+                <p><i class="fa-solid fa-envelope"></i> info@mbaletech.ac.ug</p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 Mbale Technical Institute. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
